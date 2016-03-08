@@ -34,7 +34,6 @@ Button dismissButton = (Button) customView.findViewById(R.id.custom_button);
 ### 3. Add the custom view to the dialog
 ```Java
 new MaterialStyledDialog(this)
-        .setTitle("Awesome!")
         .setDescription("What can we improve? Your feedback is always welcome.")
         .setCustomView(customView)
         .show();
