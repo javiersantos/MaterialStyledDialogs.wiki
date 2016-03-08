@@ -27,6 +27,8 @@ View customView = inflater.inflate(R.layout.custom_view, null);
 
 TextView customText = (TextView) customView.findViewById(R.id.custom_text_view);
 Button dismissButton = (Button) customView.findViewById(R.id.custom_button);
+
+...
 ```
 
 ### 3. Add the custom view to the dialog
