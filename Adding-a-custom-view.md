@@ -37,7 +37,7 @@ new MaterialStyledDialog(this)
         .setDescription("What can we improve? Your feedback is always welcome.")
         .setCustomView(customView)
         // You can also show the custom view with some padding in DP (left, top, right, bottom)
-        //.setCustomView(20, 10, 20, 10)
+        //.setCustomView(customView, 20, 20, 20, 0)
         .show();
 ```
 
